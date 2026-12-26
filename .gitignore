@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.nextflow*
+work/
+data/raw/
+data/cache/
+.env
+*.log
+*.pem
+.DS_Store
+
+release/
+.ipynb_checkpoints/

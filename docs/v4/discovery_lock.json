@@ -1,0 +1,10 @@
+{
+  "docs/v4/01_PROTOCOL.md": "d90229154b79577da2653b4b8c06cf7589bd360921f607fa6bde6747f7f83f83",
+  "discovery.py": "4f742178c864e12d378c8d71bd5f18c47c89402f66737669024ca259fb1da53e",
+  "data/samples.csv": "c5962db93117e2a307ef17679992e6e218da26c25dcc016b9b7f2921c8a369b8",
+  "work/edges.csv": "d82c25618b317f37733cf92386b21fc87a92163aac40d4c0b64e963af70922c8",
+  "work/rankings.csv": "6e9cb73edcfabff8c4d5f588c7f14b9c8c61e8572e25000db357bc4bfcd0cd40",
+  "work/H358.csv": "293c1dc886d3120ea3b218c1bdb0dccd00d9759c484aaac9a55f926cefd7ceb5",
+  "work/SW1573.csv": "c8954c9c61e7e4aa5af355b5a24fb41b849ecfdb2b9e93eb0d5a5e9b34a32ad2",
+  "work/qc.csv": "1b33d5d80f625c6f004ce888ba29cbe9580522a98532ec679db3332b9dc37edb"
+}

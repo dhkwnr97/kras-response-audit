@@ -1,0 +1,42 @@
+{
+  "GSE137912": {
+    "interpretation": "Describe time trends. No matched vehicle time course is listed.",
+    "model_time_groups": 12,
+    "samples_per_group": [
+      1
+    ]
+  },
+  "GSE275314": {
+    "interpretation": "State and exposure are confounded at the endpoint.",
+    "missing_endpoint_arms": [
+      "parental/sotorasib",
+      "resistant/DMSO"
+    ],
+    "state_by_drug_estimable": false
+  },
+  "GSE288707": {
+    "interpretation": "Assess the state-by-SR-4835 contrast within each model.",
+    "samples_per_arm": {
+      "H358": {
+        "parental/DMSO": 3,
+        "parental/SR-4835": 3,
+        "resistant/DMSO": 3,
+        "resistant/SR-4835": 3
+      },
+      "LU65": {
+        "parental/DMSO": 3,
+        "parental/SR-4835": 3,
+        "resistant/DMSO": 3,
+        "resistant/SR-4835": 3
+      }
+    }
+  },
+  "samples": 42,
+  "scope": "Metadata only. No expression or perturbation values were analyzed.",
+  "series_counts": {
+    "GSE137912": 12,
+    "GSE275314": 6,
+    "GSE288707": 24
+  },
+  "sha256_utf8_lf": "c5962db93117e2a307ef17679992e6e218da26c25dcc016b9b7f2921c8a369b8"
+}

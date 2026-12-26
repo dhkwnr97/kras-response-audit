@@ -1,0 +1,159 @@
+{
+  "all": {
+    "activity": [
+      13,
+      49,
+      52,
+      68,
+      129
+    ],
+    "expression": [
+      15,
+      17,
+      122,
+      156,
+      168
+    ]
+  },
+  "nonessential": {
+    "activity": [
+      9,
+      37,
+      39,
+      52
+    ],
+    "expression": [
+      12,
+      101,
+      131,
+      142
+    ]
+  },
+  "qc": [
+    {
+      "sample": "GSM4094255",
+      "model": "H2122",
+      "time": "0h",
+      "raw": "501",
+      "retained": "482"
+    },
+    {
+      "sample": "GSM4094256",
+      "model": "H2122",
+      "time": "4h",
+      "raw": "569",
+      "retained": "532"
+    },
+    {
+      "sample": "GSM4094257",
+      "model": "H2122",
+      "time": "24h",
+      "raw": "2954",
+      "retained": "0"
+    },
+    {
+      "sample": "GSM4094258",
+      "model": "H2122",
+      "time": "72h",
+      "raw": "958",
+      "retained": "926"
+    },
+    {
+      "sample": "GSM4094251",
+      "model": "H358",
+      "time": "0h",
+      "raw": "1118",
+      "retained": "1079"
+    },
+    {
+      "sample": "GSM4094252",
+      "model": "H358",
+      "time": "4h",
+      "raw": "1254",
+      "retained": "1205"
+    },
+    {
+      "sample": "GSM4094253",
+      "model": "H358",
+      "time": "24h",
+      "raw": "897",
+      "retained": "831"
+    },
+    {
+      "sample": "GSM4094254",
+      "model": "H358",
+      "time": "72h",
+      "raw": "965",
+      "retained": "944"
+    },
+    {
+      "sample": "GSM4094259",
+      "model": "SW1573",
+      "time": "0h",
+      "raw": "1053",
+      "retained": "1004"
+    },
+    {
+      "sample": "GSM4094260",
+      "model": "SW1573",
+      "time": "4h",
+      "raw": "1616",
+      "retained": "1522"
+    },
+    {
+      "sample": "GSM4094261",
+      "model": "SW1573",
+      "time": "24h",
+      "raw": "203",
+      "retained": "175"
+    },
+    {
+      "sample": "GSM4094262",
+      "model": "SW1573",
+      "time": "72h",
+      "raw": "1536",
+      "retained": "1477"
+    }
+  ],
+  "summary": {
+    "n": 192,
+    "hits": 5,
+    "all_10": {
+      "activity": 0,
+      "expression": 0,
+      "gain": 0,
+      "gain_pp": 0.0
+    },
+    "all_20": {
+      "activity": 1,
+      "expression": 2,
+      "gain": -1,
+      "gain_pp": -5.0
+    },
+    "all_50": {
+      "activity": 2,
+      "expression": 2,
+      "gain": 0,
+      "gain_pp": 0.0
+    },
+    "nonessential_20": {
+      "activity": 1,
+      "expression": 1,
+      "gain": 0,
+      "gain_pp": 0.0
+    },
+    "no_controls_20": {
+      "activity": 1,
+      "expression": 2,
+      "gain": -1,
+      "gain_pp": -5.0
+    },
+    "matched": {
+      "mean": 0.5612,
+      "lower": 0,
+      "upper": 2
+    },
+    "descriptive": false,
+    "preferred": "expression"
+  }
+}

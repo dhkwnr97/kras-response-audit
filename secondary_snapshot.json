@@ -1,0 +1,103 @@
+{
+  "chembl_human_sequence_headers": 6259,
+  "complete_models": [
+    "ACH-000311",
+    "ACH-000444",
+    "ACH-000496",
+    "ACH-000511",
+    "ACH-000521",
+    "ACH-000667",
+    "ACH-000672",
+    "ACH-000677",
+    "ACH-000845",
+    "ACH-000860",
+    "ACH-000900"
+  ],
+  "compound": "BRD:BRD-K00010385-001-01-9",
+  "default_expression_shape": [
+    2130,
+    19218
+  ],
+  "depmap_models": 2554,
+  "gene_effect_shape": [
+    1361,
+    18434
+  ],
+  "gtex_tissues": 28,
+  "inputs": {
+    "ChEMBL/37/chembl_37.fa.gz": {
+      "bytes": 4794728,
+      "sha256": "8f59596c4ee8f6cc7abcc59a4ea6f785ce428945de322fe9be6fb50808a7a9ae"
+    },
+    "CollecTRI/8192729/CollecTRI_regulons.csv": {
+      "bytes": 4345649,
+      "sha256": "4473c9189dd53dacc80297709ad1452dda1086a1cc2185f9a56146c261668701"
+    },
+    "DepMap/26Q3/CRISPRGeneEffect.csv": {
+      "bytes": 497139964,
+      "sha256": "1e0c492944a7297c0eda179081a1e81a1cfe41a97628facd7eddbdda1a7504ee"
+    },
+    "DepMap/26Q3/CRISPRInferredCommonEssentials.csv": {
+      "bytes": 31014,
+      "sha256": "149e173a83545f296a933ecaab337c2842b59900d4dc32e84f08569112b43613"
+    },
+    "DepMap/26Q3/Model.csv": {
+      "bytes": 789805,
+      "sha256": "65eb1895800e71a963a3ab56e5d08c8d006cb0d9e7aa68f7e34a3810a2a3cbc7"
+    },
+    "DepMap/26Q3/OmicsExpressionTPMLogp1HumanProteinCodingGenes.csv": {
+      "bytes": 394997160,
+      "sha256": "252d1fedc7014953b19ffe5d68151b4df973c8078b12c9e5ccd97e292548d177"
+    },
+    "DepMap/26Q3/OmicsProfiles.csv": {
+      "bytes": 882568,
+      "sha256": "4241e537f0b23139c0e525b4d78fb53ee65c5507771a33e2cd5debd78f7179ea"
+    },
+    "DepMap/26Q3/OmicsSomaticMutations.csv": {
+      "bytes": 642018258,
+      "sha256": "b8f89677d4ce2b724e48e2276f9a47f5b6fdaff3cab0bf115f90ef97c1be1cfd"
+    },
+    "DepMap/26Q3/README.txt": {
+      "bytes": 48405,
+      "sha256": "5672d9e04f18320e9ca1d25747427275dcabb44bffe45eba34d196f1b44dd3ec"
+    },
+    "GTEx/HPA26/rna_tissue_gtex.tsv.zip": {
+      "bytes": 4641161,
+      "sha256": "939bcd2f34b5572094bc13e4e87da46c910a02b280b4e5e72b8c1acc35bef63b"
+    },
+    "PRISM/24Q2/Repurposing_Public_24Q2_Cell_Line_Meta_Data.csv": {
+      "bytes": 157294,
+      "sha256": "13a85da9e45656c455d3911a4491f3636d7d0975a9d2333dc3d0a3e2cd3b0526"
+    },
+    "PRISM/24Q2/Repurposing_Public_24Q2_Extended_Primary_Compound_List.csv": {
+      "bytes": 719567,
+      "sha256": "7e78f5901c1a97d2baab0789ab89832e716388da4eacaa9f094e7d2f2f5a3463"
+    },
+    "PRISM/24Q2/Repurposing_Public_24Q2_Extended_Primary_Data_Matrix.csv": {
+      "bytes": 72456953,
+      "sha256": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d"
+    },
+    "PRISM/24Q2/Repurposing_Public_24Q2_Readme.txt": {
+      "bytes": 12930,
+      "sha256": "008d6d204f033dcb2e9dc558f3b371087370de341e334a456a762bb0768d717b"
+    },
+    "PRISM/24Q2/Repurposing_Public_24Q2_Treatment_Meta_Data.csv": {
+      "bytes": 1510417,
+      "sha256": "6be6422ba804ad0775e78b457677bdf088707b9354746a03e110ae63f5eb2061"
+    },
+    "TCGA/LUAD_Xena/HiSeqV2.gz": {
+      "bytes": 30884695,
+      "sha256": "5432e5a67fc4c4fd6ca22f76f18494756f0e8409a8969df3157935f39947aa00"
+    }
+  },
+  "kras_g12c_lung": 15,
+  "luad_models": 8,
+  "network_pairs": 43175,
+  "prism_shape": [
+    6790,
+    919
+  ],
+  "sotorasib_finite": 892,
+  "tcga_genes": 20530,
+  "tcga_primary_participants": 515
+}

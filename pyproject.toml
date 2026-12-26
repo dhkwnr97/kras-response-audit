@@ -1,0 +1,17 @@
+[project]
+name = "kras-response-audit"
+version = "1.0.0"
+description = "A retrospective comparison of transcription factor rankings in H358 cells"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "duckdb==2.0.1", "pyarrow==27.0.0",
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "pandas==3.1.2",
+  "matplotlib==3.11.2",
+  "openpyxl==3.1.5",
+]
+
+[tool.uv]
+package = false
+

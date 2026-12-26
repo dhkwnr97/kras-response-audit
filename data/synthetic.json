@@ -1,0 +1,962 @@
+[
+ {
+  "activity": 1,
+  "expression": 82,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 2,
+  "expression": 15,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 3,
+  "expression": 4,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 4,
+  "expression": 95,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 5,
+  "expression": 36,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 6,
+  "expression": 32,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 7,
+  "expression": 29,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 8,
+  "expression": 18,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 9,
+  "expression": 117,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 10,
+  "expression": 14,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 11,
+  "expression": 87,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 12,
+  "expression": 112,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 13,
+  "expression": 70,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 14,
+  "expression": 12,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 15,
+  "expression": 76,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 16,
+  "expression": 55,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 17,
+  "expression": 5,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 18,
+  "expression": 118,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 19,
+  "expression": 107,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 20,
+  "expression": 28,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 21,
+  "expression": 30,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 22,
+  "expression": 65,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 23,
+  "expression": 78,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 24,
+  "expression": 103,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 25,
+  "expression": 72,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 26,
+  "expression": 26,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 27,
+  "expression": 92,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 28,
+  "expression": 84,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 29,
+  "expression": 90,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 30,
+  "expression": 108,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 31,
+  "expression": 54,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 32,
+  "expression": 114,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 33,
+  "expression": 58,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 34,
+  "expression": 106,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 35,
+  "expression": 116,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 36,
+  "expression": 1,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 37,
+  "expression": 21,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 38,
+  "expression": 105,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 39,
+  "expression": 44,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 40,
+  "expression": 86,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 41,
+  "expression": 20,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 42,
+  "expression": 101,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 43,
+  "expression": 120,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 44,
+  "expression": 111,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 45,
+  "expression": 102,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 46,
+  "expression": 49,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 47,
+  "expression": 13,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 48,
+  "expression": 46,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 49,
+  "expression": 45,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 50,
+  "expression": 34,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 51,
+  "expression": 6,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 52,
+  "expression": 59,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 53,
+  "expression": 16,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 54,
+  "expression": 75,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 55,
+  "expression": 11,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 56,
+  "expression": 38,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 57,
+  "expression": 47,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 58,
+  "expression": 37,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 59,
+  "expression": 74,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 60,
+  "expression": 73,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 61,
+  "expression": 104,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 62,
+  "expression": 3,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 63,
+  "expression": 43,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 64,
+  "expression": 119,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 65,
+  "expression": 50,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 66,
+  "expression": 19,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 67,
+  "expression": 91,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 68,
+  "expression": 57,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 69,
+  "expression": 7,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 70,
+  "expression": 25,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 71,
+  "expression": 113,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 72,
+  "expression": 100,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 73,
+  "expression": 41,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 74,
+  "expression": 24,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 75,
+  "expression": 66,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 76,
+  "expression": 64,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 77,
+  "expression": 23,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 78,
+  "expression": 77,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 79,
+  "expression": 56,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 80,
+  "expression": 60,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 81,
+  "expression": 39,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 82,
+  "expression": 61,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 83,
+  "expression": 35,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 84,
+  "expression": 68,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 85,
+  "expression": 40,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 86,
+  "expression": 67,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 87,
+  "expression": 51,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 88,
+  "expression": 42,
+  "hit": 1,
+  "essential": 1,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 89,
+  "expression": 53,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 90,
+  "expression": 22,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 91,
+  "expression": 81,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 92,
+  "expression": 27,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 93,
+  "expression": 71,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 94,
+  "expression": 79,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 95,
+  "expression": 2,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 96,
+  "expression": 8,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 97,
+  "expression": 109,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 98,
+  "expression": 99,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 99,
+  "expression": 62,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 100,
+  "expression": 9,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 101,
+  "expression": 69,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 102,
+  "expression": 52,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 103,
+  "expression": 98,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 104,
+  "expression": 83,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 105,
+  "expression": 63,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 106,
+  "expression": 17,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 107,
+  "expression": 33,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 108,
+  "expression": 89,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 109,
+  "expression": 80,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 110,
+  "expression": 48,
+  "hit": 1,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 111,
+  "expression": 110,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 3
+ },
+ {
+  "activity": 112,
+  "expression": 97,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 4
+ },
+ {
+  "activity": 113,
+  "expression": 88,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 5
+ },
+ {
+  "activity": 114,
+  "expression": 94,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 6
+ },
+ {
+  "activity": 115,
+  "expression": 31,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 7
+ },
+ {
+  "activity": 116,
+  "expression": 93,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 8
+ },
+ {
+  "activity": 117,
+  "expression": 115,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 0
+ },
+ {
+  "activity": 118,
+  "expression": 96,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 1
+ },
+ {
+  "activity": 119,
+  "expression": 85,
+  "hit": 0,
+  "essential": 0,
+  "control": 0,
+  "stratum": 2
+ },
+ {
+  "activity": 120,
+  "expression": 10,
+  "hit": 0,
+  "essential": 1,
+  "control": 0,
+  "stratum": 3
+ }
+]
