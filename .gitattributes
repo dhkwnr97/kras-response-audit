@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+docs/v1.1/PROTOCOL.md -text
+docs/v1.1/IJMS.md -text
+data/v1.1/inventory.csv -text

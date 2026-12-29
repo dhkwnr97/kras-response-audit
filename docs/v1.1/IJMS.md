@@ -1,0 +1,3 @@
+# Supplementary analysis | IJMS 27, 10902
+
+The workbook structure and example A1BG row were visible before this decision. Use all four score sheets. Pair H358 with the original 192 TF ranking and H2122 with the frozen 48 h RNA ranking. Compute Spearman correlation against negative Score_diff and report the lowest 5% of unique finite genome-wide Score_diff values as an exploratory depletion tail. Exclude missing and duplicated genes. Preserve the two compounds separately. These relative tails are not the authors' resistance calls. Reuse of the same expression ranking across drugs limits independence. Report the screen agreement in H2122 under adagrasib separately.

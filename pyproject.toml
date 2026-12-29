@@ -1,6 +1,6 @@
 [project]
 name = "kras-response-audit"
-version = "1.0.0"
+version = "1.1.0"
 description = "A retrospective comparison of transcription factor rankings in H358 cells"
 requires-python = ">=3.13,<3.14"
 dependencies = [

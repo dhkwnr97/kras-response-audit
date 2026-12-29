@@ -1,0 +1,6 @@
+path,bytes,sha256,source,role
+../data/validation/v1.1/GSE246804/GSE246804_geneData.txt.gz,10999252,0e663094c3fbd0a93ad08a9267058e115e5927b3a20904efa9693527bfc96e4d,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246804/suppl/GSE246804_geneData.txt.gz,Published gene scores
+../data/validation/v1.1/GSE246804/GSE246804_sgRNAData.txt.gz,160139169,7d6d300d7b8e9b31a39f635935573e3c585c42d22eff77a13cb85b9ab70e4ce2,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246804/suppl/GSE246804_sgRNAData.txt.gz,EPIC guide counts
+../data/validation/v1.1/Enrichr/GO_Biological_Process_2025.gmt,1355236,1da706f11c4e298b9e2f1c35c6c9758750f3cf80d193ab46f29d4c750d05a075,https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2025,Gene set membership
+../data/validation/v1.1/Enrichr/MSigDB_Hallmark_2020.gmt,44236,c5d03bcbc8fb76555847d96471a4c005ba8ffaaa63ef831c43a91419ce6fbed8,https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=MSigDB_Hallmark_2020,Gene set membership
+work/tools/mageck2-0.4.0.tar.gz,580845,0c3df99097958613c0e160e6c25a417d6d098b864c904baf917e8f042ce2dec1,https://pypi.org/project/mageck2/0.4.0/,MAGeCK2 source archive
